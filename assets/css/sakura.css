@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(#ffe6f2, #fff);
+  font-family: 'Segoe UI';
+}
+
+.navbar {
+  background-color: #ffb6c1;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px pink;
+}
+
+h1, h2 {
+  color: #d63384;
+}
